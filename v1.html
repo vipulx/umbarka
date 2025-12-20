@@ -191,11 +191,11 @@ transform: translateY(0);
         <div class="max-w-7xl mx-auto px-6">
             <p class="text-center text-xs font-medium mb-8 uppercase tracking-widest reveal text-gray-400">Authorized Admission Partners For</p>
             <div class="flex flex-wrap justify-center items-center gap-12 md:gap-20 opacity-60 grayscale hover:grayscale-0 transition-all duration-700 reveal delay-100">
-                <img src="https://upload.wikimedia.org/wikipedia/en/thumb/8/89/Manipal_University_logo.png/200px-Manipal_University_logo.png" alt="Manipal Online" class="h-16 w-auto object-contain mix-blend-multiply">
-                <img src="https://upload.wikimedia.org/wikipedia/en/thumb/6/67/Jain_University_logo.png/200px-Jain_University_logo.png" alt="Jain University" class="h-16 w-auto object-contain mix-blend-multiply">
-                <img src="https://upload.wikimedia.org/wikipedia/en/thumb/6/69/Amity_University_logo.png/200px-Amity_University_logo.png" alt="Amity Online" class="h-16 w-auto object-contain mix-blend-multiply">
-                <img src="https://upload.wikimedia.org/wikipedia/en/thumb/e/e0/Chandigarh_University_logo.png/200px-Chandigarh_University_logo.png" alt="Chandigarh University" class="h-16 w-auto object-contain mix-blend-multiply">
-                <img src="https://upload.wikimedia.org/wikipedia/en/thumb/2/25/Symbiosis_International_University_logo.png/200px-Symbiosis_International_University_logo.png" alt="Symbiosis ODL" class="h-16 w-auto object-contain mix-blend-multiply">
+                <img src="images/icons/manipal_icon.png" alt="Manipal Online" class="h-16 w-auto object-contain mix-blend-multiply">
+                <img src="images/icons/graphic_icon.png" alt="Jain University" class="h-16 w-auto object-contain mix-blend-multiply">
+                <img src="images/icons/lpu_icon.png" alt="Amity Online" class="h-16 w-auto object-contain mix-blend-multiply">
+                <img src="images/icons/Parul_icon.png" alt="Chandigarh University" class="h-16 w-auto object-contain mix-blend-multiply">
+                <img src="images/icons/Parul_icon.png" alt="Symbiosis ODL" class="h-16 w-auto object-contain mix-blend-multiply">
             </div>
         </div>
     </section>
@@ -209,55 +209,70 @@ transform: translateY(0);
             </div>
             
             <div class="grid md:grid-cols-3 lg:grid-cols-4 gap-6" id="college-grid">
-                <!-- College Card 1 -->
-                <div class="bg-white rounded-xl shadow-sm border border-gray-100 overflow-hidden hover:shadow-md transition-all cursor-pointer group" onclick="openCollegeModal('Manipal Online', 'Online MBA, MCA, BBA', '₹1.5L', 'https://upload.wikimedia.org/wikipedia/en/thumb/8/89/Manipal_University_logo.png/200px-Manipal_University_logo.png')">
-                    <div class="h-40 bg-gray-50 p-6 flex items-center justify-center relative">
-                        <img src="https://upload.wikimedia.org/wikipedia/en/thumb/8/89/Manipal_University_logo.png/200px-Manipal_University_logo.png" class="max-h-full max-w-full object-contain mix-blend-multiply group-hover:scale-110 transition-transform duration-500" alt="Manipal">
+                <!-- College Card 1: Lovely Professional University -->
+                <div class="bg-white rounded-xl shadow-sm border border-gray-100 overflow-hidden hover:shadow-md transition-all cursor-pointer group" onclick="openCollegeModal(0)">
+                    <div class="h-56 bg-white relative flex items-center justify-center overflow-hidden">
+                        <img src="images/college/lpu.png" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" alt="LPU">
                     </div>
-                    <div class="p-4">
-                        <h3 class="font-bold text-lg mb-1">Manipal Online</h3>
+                    <div class="p-4 border-t border-gray-50">
+                        <h3 class="font-bold text-lg mb-1">Lovely Professional Univ.</h3>
+                        <p class="text-xs text-gray-500">UGC Entitled • NAAC A++</p>
+                    </div>
+                </div>
+
+                <!-- College Card 2: Parul University -->
+                <div class="bg-white rounded-xl shadow-sm border border-gray-100 overflow-hidden hover:shadow-md transition-all cursor-pointer group" onclick="openCollegeModal(1)">
+                    <div class="h-56 bg-white relative flex items-center justify-center overflow-hidden">
+                        <img src="images/college/parul.png" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" alt="Parul University">
+                    </div>
+                    <div class="p-4 border-t border-gray-50">
+                        <h3 class="font-bold text-lg mb-1">Parul University</h3>
+                        <p class="text-xs text-gray-500">UGC Entitled • NAAC A++</p>
+                    </div>
+                </div>
+
+                <!-- College Card 3: Graphic Era -->
+                <div class="bg-white rounded-xl shadow-sm border border-gray-100 overflow-hidden hover:shadow-md transition-all cursor-pointer group" onclick="openCollegeModal(2)">
+                    <div class="h-56 bg-white relative flex items-center justify-center overflow-hidden">
+                        <img src="images/college/graphic.png" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" alt="Graphic Era">
+                    </div>
+                    <div class="p-4 border-t border-gray-50">
+                        <h3 class="font-bold text-lg mb-1">Graphic Era Univ.</h3>
                         <p class="text-xs text-gray-500">UGC Entitled • NAAC A+</p>
                     </div>
                 </div>
-                 <!-- College Card 2 -->
-                <div class="bg-white rounded-xl shadow-sm border border-gray-100 overflow-hidden hover:shadow-md transition-all cursor-pointer group" onclick="openCollegeModal('Jain University', 'Online MBA, BBA, MCA', '₹1.2L', 'https://upload.wikimedia.org/wikipedia/en/thumb/6/67/Jain_University_logo.png/200px-Jain_University_logo.png')">
-                    <div class="h-40 bg-gray-50 p-6 flex items-center justify-center relative">
-                        <img src="https://upload.wikimedia.org/wikipedia/en/thumb/6/67/Jain_University_logo.png/200px-Jain_University_logo.png" class="max-h-full max-w-full object-contain mix-blend-multiply group-hover:scale-110 transition-transform duration-500" alt="Jain">
+
+                <!-- College Card 4: NMIMS -->
+                <div class="bg-white rounded-xl shadow-sm border border-gray-100 overflow-hidden hover:shadow-md transition-all cursor-pointer group" onclick="openCollegeModal(3)">
+                    <div class="h-56 bg-white relative flex items-center justify-center overflow-hidden">
+                        <img src="images/college/nmims.png" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" alt="NMIMS">
                     </div>
-                    <div class="p-4">
-                        <h3 class="font-bold text-lg mb-1">Jain University</h3>
-                        <p class="text-xs text-gray-500">UGC Entitled • NIRF Ranked</p>
-                    </div>
-                </div>
-                 <!-- College Card 3 -->
-                <div class="bg-white rounded-xl shadow-sm border border-gray-100 overflow-hidden hover:shadow-md transition-all cursor-pointer group" onclick="openCollegeModal('Amity Online', 'Online MBA, BCA, MCA', '₹1.8L', 'https://upload.wikimedia.org/wikipedia/en/thumb/6/69/Amity_University_logo.png/200px-Amity_University_logo.png')">
-                    <div class="h-40 bg-gray-50 p-6 flex items-center justify-center relative">
-                        <img src="https://upload.wikimedia.org/wikipedia/en/thumb/6/69/Amity_University_logo.png/200px-Amity_University_logo.png" class="max-h-full max-w-full object-contain mix-blend-multiply group-hover:scale-110 transition-transform duration-500" alt="Amity">
-                    </div>
-                    <div class="p-4">
-                        <h3 class="font-bold text-lg mb-1">Amity Online</h3>
-                        <p class="text-xs text-gray-500">UGC Entitled • US & UK Accredited</p>
-                    </div>
-                </div>
-                 <!-- College Card 4 -->
-                <div class="bg-white rounded-xl shadow-sm border border-gray-100 overflow-hidden hover:shadow-md transition-all cursor-pointer group" onclick="openCollegeModal('Chandigarh University', 'Online MBA, MCA, BA', '₹1.0L', 'https://upload.wikimedia.org/wikipedia/en/thumb/e/e0/Chandigarh_University_logo.png/200px-Chandigarh_University_logo.png')">
-                    <div class="h-40 bg-gray-50 p-6 flex items-center justify-center relative">
-                        <img src="https://upload.wikimedia.org/wikipedia/en/thumb/e/e0/Chandigarh_University_logo.png/200px-Chandigarh_University_logo.png" class="max-h-full max-w-full object-contain mix-blend-multiply group-hover:scale-110 transition-transform duration-500" alt="Chandigarh">
-                    </div>
-                    <div class="p-4">
-                        <h3 class="font-bold text-lg mb-1">Chandigarh Univ.</h3>
+                    <div class="p-4 border-t border-gray-50">
+                        <h3 class="font-bold text-lg mb-1">NMIMS Global</h3>
                         <p class="text-xs text-gray-500">UGC Entitled • NAAC A+</p>
                     </div>
                 </div>
                 
-                 <!-- Hidden Rows (Example) -->
-                <div class="bg-white rounded-xl shadow-sm border border-gray-100 overflow-hidden hover:shadow-md transition-all cursor-pointer group hidden-college hidden" onclick="openCollegeModal('Symbiosis ODL', 'Online MBA, PGDBA', '₹2.0L', 'https://upload.wikimedia.org/wikipedia/en/thumb/2/25/Symbiosis_International_University_logo.png/200px-Symbiosis_International_University_logo.png')">
-                    <div class="h-40 bg-gray-50 p-6 flex items-center justify-center relative">
-                        <img src="https://upload.wikimedia.org/wikipedia/en/thumb/2/25/Symbiosis_International_University_logo.png/200px-Symbiosis_International_University_logo.png" class="max-h-full max-w-full object-contain mix-blend-multiply group-hover:scale-110 transition-transform duration-500" alt="Symbiosis">
+                <!-- Hidden Rows -->
+                <!-- College Card 5: Chitkara University -->
+                <div class="bg-white rounded-xl shadow-sm border border-gray-100 overflow-hidden hover:shadow-md transition-all cursor-pointer group hidden-college hidden" onclick="openCollegeModal(4)">
+                    <div class="h-56 bg-white relative flex items-center justify-center overflow-hidden">
+                        <img src="images/college/chitkara.png" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" alt="Chitkara">
                     </div>
-                    <div class="p-4">
-                        <h3 class="font-bold text-lg mb-1">Symbiosis ODL</h3>
-                        <p class="text-xs text-gray-500">UGC Entitled • Top Rated</p>
+                    <div class="p-4 border-t border-gray-50">
+                        <h3 class="font-bold text-lg mb-1">Chitkara University</h3>
+                        <p class="text-xs text-gray-500">UGC Entitled • NAAC A+</p>
+                    </div>
+                </div>
+
+                <!-- College Card 6: Chandigarh University -->
+                <div class="bg-white rounded-xl shadow-sm border border-gray-100 overflow-hidden hover:shadow-md transition-all cursor-pointer group hidden-college hidden" onclick="openCollegeModal(5)">
+                    <div class="h-56 bg-white relative flex items-center justify-center overflow-hidden">
+                        <img src="images/college/chandigarh.png" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" alt="Chandigarh">
+                    </div>
+                    <div class="p-4 border-t border-gray-50">
+                        <h3 class="font-bold text-lg mb-1">Chandigarh Univ.</h3>
+                        <p class="text-xs text-gray-500">UGC Entitled • NAAC A+</p>
                     </div>
                 </div>
             </div>
@@ -274,11 +289,20 @@ transform: translateY(0);
     <div id="college-modal" class="fixed inset-0 z-[60] flex items-center justify-center hidden opacity-0 pointer-events-none transition-all duration-300">
         <div class="absolute inset-0 bg-black/50 backdrop-blur-sm" onclick="closeCollegeModal()"></div>
         <div class="bg-white w-full max-w-2xl rounded-2xl shadow-2xl relative z-10 m-4 overflow-hidden transform scale-95 transition-transform duration-300 max-h-[90vh] overflow-y-auto" id="college-modal-content">
-            <div class="h-40 bg-gray-50 relative flex items-center justify-center p-6 border-b border-gray-100">
-                <button onclick="closeCollegeModal()" class="absolute top-4 right-4 p-2 rounded-full bg-white hover:bg-gray-100 transition-colors z-20 shadow-sm border border-gray-200">
-                    <i data-lucide="x" class="w-4 h-4 text-gray-600"></i>
+            <div class="h-56 bg-white relative flex items-center justify-center overflow-hidden border-b border-gray-100 group">
+                <button onclick="closeCollegeModal()" class="absolute top-4 right-4 p-2 rounded-full bg-white/80 hover:bg-white transition-colors z-20 shadow-sm backdrop-blur-sm">
+                    <i data-lucide="x" class="w-4 h-4 text-gray-900"></i>
                 </button>
-                <img id="modal-img" src="" class="h-full w-auto object-contain mix-blend-multiply">
+                
+                <!-- Navigation Buttons -->
+                <button onclick="changeCollege(-1)" class="absolute left-4 top-1/2 -translate-y-1/2 p-2 rounded-full bg-white/80 hover:bg-white shadow-md z-20 backdrop-blur-sm opacity-0 group-hover:opacity-100 transition-opacity">
+                    <i data-lucide="chevron-left" class="w-6 h-6 text-gray-900"></i>
+                </button>
+                <button onclick="changeCollege(1)" class="absolute right-4 top-1/2 -translate-y-1/2 p-2 rounded-full bg-white/80 hover:bg-white shadow-md z-20 backdrop-blur-sm opacity-0 group-hover:opacity-100 transition-opacity">
+                    <i data-lucide="chevron-right" class="w-6 h-6 text-gray-900"></i>
+                </button>
+
+                <img id="modal-img" src="" class="w-full h-full object-cover">
             </div>
             
             <div class="p-8">
@@ -990,6 +1014,72 @@ transform: translateY(0);
         // Initialize Icons
         lucide.createIcons();
 
+        // College Data
+        const colleges = [
+            {
+                name: 'Lovely Professional Univ.',
+                courses: 'Online MBA, MCA, BCA',
+                fees: '₹1.6L',
+                logo: 'images/college/lpu.png',
+                location: 'Jalandhar, Punjab',
+                placement: '₹6-12 LPA',
+                emi: 'Starts ₹3,500',
+                accreditation: 'NAAC A++'
+            },
+            {
+                name: 'Parul University',
+                courses: 'Online MBA, BBA, MCA',
+                fees: '₹1.2L',
+                logo: 'images/college/parul.png',
+                location: 'Vadodara, Gujarat',
+                placement: '₹4-8 LPA',
+                emi: 'Starts ₹3,000',
+                accreditation: 'NAAC A++'
+            },
+            {
+                name: 'Graphic Era University',
+                courses: 'Online MBA, BCA, MCA',
+                fees: '₹1.4L',
+                logo: 'images/college/graphic.png',
+                location: 'Dehradun, Uttarakhand',
+                placement: '₹5-9 LPA',
+                emi: 'Starts ₹4,000',
+                accreditation: 'NAAC A+'
+            },
+            {
+                name: 'NMIMS Global',
+                courses: 'Online MBA, PGDM, BBA',
+                fees: '₹1.8L',
+                logo: 'images/college/nmims.png',
+                location: 'Mumbai, Maharashtra',
+                placement: '₹8-18 LPA',
+                emi: 'Starts ₹5,500',
+                accreditation: 'NAAC A+'
+            },
+            {
+                name: 'Chitkara University',
+                courses: 'Online MBA, BBA',
+                fees: '₹1.6L',
+                logo: 'images/college/chitkara.png',
+                location: 'Chandigarh, Punjab',
+                placement: '₹6-10 LPA',
+                emi: 'Starts ₹4,500',
+                accreditation: 'NAAC A+'
+            },
+            {
+                name: 'Chandigarh University',
+                courses: 'Online MBA, MCA, BA',
+                fees: '₹1.0L',
+                logo: 'images/college/chandigarh.png',
+                location: 'Mohali, Punjab',
+                placement: '₹5-12 LPA',
+                emi: 'Starts ₹3,000',
+                accreditation: 'NAAC A+'
+            }
+        ];
+
+        let currentCollegeIndex = 0;
+
         // College Section Logic
         function toggleColleges() {
             const hiddenColleges = document.querySelectorAll('.hidden-college');
@@ -998,7 +1088,6 @@ transform: translateY(0);
             hiddenColleges.forEach(el => {
                 if (el.classList.contains('hidden')) {
                     el.classList.remove('hidden');
-                    // Small delay to allow display:block to apply before opacity transition if needed
                     setTimeout(() => el.classList.remove('opacity-0'), 10);
                 } else {
                     el.classList.add('hidden');
@@ -1013,47 +1102,24 @@ transform: translateY(0);
             }
         }
 
-        function openCollegeModal(name, courses, fees, logoUrl) {
+        function openCollegeModal(index) {
+            currentCollegeIndex = index;
+            const data = colleges[index];
             const modal = document.getElementById('college-modal');
             const content = document.getElementById('college-modal-content');
             
-            document.getElementById('modal-title').innerText = name;
-            document.getElementById('modal-fees').innerText = fees;
-            document.getElementById('modal-img').src = logoUrl;
-            
-            // Generate Mock Data based on name (Since we aren't passing everything yet)
-            // Ideally this should come from a data object
-            const locationMap = {
-                'Manipal Online': 'Jaipur, Rajasthan',
-                'Jain University': 'Bangalore, Karnataka',
-                'Amity Online': 'Noida, Uttar Pradesh',
-                'Chandigarh University': 'Mohali, Punjab',
-                'Symbiosis ODL': 'Pune, Maharashtra'
-            };
-            document.getElementById('modal-location').innerText = locationMap[name] || 'India';
-            
-            const placementMap = {
-                'Manipal Online': '₹8.5 LPA Avg',
-                'Jain University': '₹6.2 LPA Avg',
-                'Amity Online': '₹5.5 LPA Avg',
-                'Chandigarh University': '₹7.0 LPA Avg',
-                'Symbiosis ODL': '₹10.5 LPA Avg'
-            };
-            document.getElementById('modal-placement').innerText = placementMap[name] || '₹6.5 LPA Avg';
-
-            const emiMap = {
-                 'Manipal Online': 'Starts ₹5,500',
-                 'Jain University': 'Starts ₹3,500',
-                 'Amity Online': 'Starts ₹4,999',
-                 'Chandigarh University': 'Starts ₹3,000',
-                 'Symbiosis ODL': 'Starts ₹8,000'
-            };
-            document.getElementById('modal-emi').innerText = emiMap[name] || 'Available';
+            // Populate Data
+            document.getElementById('modal-title').innerText = data.name;
+            document.getElementById('modal-fees').innerText = data.fees;
+            document.getElementById('modal-img').src = data.logo;
+            document.getElementById('modal-location').innerText = data.location;
+            document.getElementById('modal-placement').innerText = data.placement;
+            document.getElementById('modal-emi').innerText = data.emi;
 
             // Process Courses into Tags
             const coursesContainer = document.getElementById('modal-courses-tags');
-            coursesContainer.innerHTML = ''; // Clear previous
-            const courseList = courses.split(', ');
+            coursesContainer.innerHTML = ''; 
+            const courseList = data.courses.split(', ');
             courseList.forEach(course => {
                 const tag = document.createElement('span');
                 tag.className = 'px-3 py-1.5 rounded-lg bg-gray-100 text-gray-700 text-xs font-medium border border-gray-200';
@@ -1061,14 +1127,32 @@ transform: translateY(0);
                 coursesContainer.appendChild(tag);
             });
 
-            
+            // Show Modal
             modal.classList.remove('hidden');
-            // Force reflow
-            void modal.offsetWidth; 
-            
+            void modal.offsetWidth; // Force reflow
             modal.classList.remove('opacity-0', 'pointer-events-none');
             content.classList.remove('scale-95');
             document.body.style.overflow = 'hidden';
+        }
+
+        function changeCollege(direction) {
+            let newIndex = currentCollegeIndex + direction;
+            
+            // Loop functionality
+            if (newIndex < 0) {
+                newIndex = colleges.length - 1;
+            } else if (newIndex >= colleges.length) {
+                newIndex = 0;
+            }
+            
+            // Add a small fade effect for smoother transition
+            const content = document.getElementById('college-modal-content');
+            content.classList.add('opacity-50');
+            
+            setTimeout(() => {
+                openCollegeModal(newIndex);
+                content.classList.remove('opacity-50');
+            }, 150);
         }
 
         function closeCollegeModal() {
