@@ -32,7 +32,7 @@ transform: translateY(0);
 .delay-300 { transition-delay: 0.3s; }
 .delay-400 { transition-delay: 0.4s; }
 
-/* Modal Transition */
+/* Modal Transition - Centered Popup */
 #application-modal { transition: opacity 0.3s ease-in-out, visibility 0.3s ease-in-out; }
 #application-modal.hidden-modal { opacity: 0; visibility: hidden; pointer-events: none; }
 #application-modal.visible-modal { opacity: 1; visibility: visible; pointer-events: auto; }
@@ -60,14 +60,24 @@ transform: translateY(0);
                 <a href="#courses" class="transition-colors hover:text-black">Trending Courses</a>
             </div>
 
-            <div class="flex items-center gap-4">
-                <button onclick="toggleModal()" class="px-5 py-2.5 rounded-full text-sm font-medium transition-all flex items-center gap-2 shadow-lg hover:shadow-xl hover:-translate-y-0.5 bg-black text-white hover:bg-gray-800">
-                    Apply Now
-                    <i data-lucide="arrow-right" class="w-4 h-4"></i>
+            <div class="flex items-center gap-4 md:hidden">
+                <button onclick="toggleNav()" class="px-5 py-2.5 rounded-full text-sm font-medium transition-all flex items-center gap-2 shadow-lg hover:shadow-xl hover:-translate-y-0.5 bg-black text-white hover:bg-gray-800 md:hidden">
+                    Menu
+                    <i data-lucide="menu" class="w-4 h-4"></i>
                 </button>
             </div>
         </div>
     </nav>
+    <!-- Mobile Navigation Panel -->
+    <div id="mobile-menu" class="fixed top-20 left-0 right-0 z-40 bg-white border-b border-gray-100 shadow-sm hidden">
+        <div class="max-w-7xl mx-auto px-6 py-4 grid grid-cols-2 gap-4 text-sm">
+            <a href="#universities" class="py-2 text-gray-700 hover:text-black">Partner Universities</a>
+            <a href="#how-it-works" class="py-2 text-gray-700 hover:text-black">How it works</a>
+            <a href="#reviews" class="py-2 text-gray-700 hover:text-black">Student Stories</a>
+            <a href="#courses" class="py-2 text-gray-700 hover:text-black">Trending Courses</a>
+            <a href="#find-college" class="py-2 text-gray-700 hover:text-black">Find College</a>
+        </div>
+    </div>
 
     <!-- Application Modal (Pop-up Form) -->
     <div id="application-modal" class="fixed inset-0 z-50 flex items-center justify-center hidden-modal">
@@ -186,6 +196,190 @@ transform: translateY(0);
         </div>
     </section>
 
+    <section class="py-24 bg-gray-50" id="international">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-serif font-medium mb-4">International Degrees.</h2>
+                <p class="text-gray-500">Globally recognized online programs.</p>
+            </div>
+            <div class="grid md:grid-cols-3 lg:grid-cols-4 gap-6">
+                <div class="rounded-2xl overflow-hidden border bg-white hover:shadow-md transition-all cursor-pointer group">
+                    <div class="h-40 bg-gray-100 relative overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1503676260728-2f76a93b0eaa?q=80&w=1600&auto=format&fit=crop" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="Global MBA">
+                    </div>
+                    <div class="p-4">
+                        <h3 class="font-semibold">Global MBA</h3>
+                        <p class="text-xs text-gray-500">UK/US Universities</p>
+                    </div>
+                </div>
+                <div class="rounded-2xl overflow-hidden border bg-white hover:shadow-md transition-all cursor-pointer group">
+                    <div class="h-40 bg-gray-100 relative overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?q=80&w=1600&auto=format&fit=crop" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="MS Computer Science">
+                    </div>
+                    <div class="p-4">
+                        <h3 class="font-semibold">MS Computer Science</h3>
+                        <p class="text-xs text-gray-500">US/EU Universities</p>
+                    </div>
+                </div>
+                <div class="rounded-2xl overflow-hidden border bg-white hover:shadow-md transition-all cursor-pointer group">
+                    <div class="h-40 bg-gray-100 relative overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1523580494863-6f3031224c94?q=80&w=1600&auto=format&fit=crop" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="Data Science MSc">
+                    </div>
+                    <div class="p-4">
+                        <h3 class="font-semibold">MSc Data Science</h3>
+                        <p class="text-xs text-gray-500">UK/EU Universities</p>
+                    </div>
+                </div>
+                <div class="rounded-2xl overflow-hidden border bg-white hover:shadow-md transition-all cursor-pointer group">
+                    <div class="h-40 bg-gray-100 relative overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1504609813442-a8924e83f76e?q=80&w=1600&auto=format&fit=crop" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt="International BBA">
+                    </div>
+                    <div class="p-4">
+                        <h3 class="font-semibold">International BBA</h3>
+                        <p class="text-xs text-gray-500">Global Business Schools</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 bg-[#FDFCF8]" id="specializations">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-serif font-medium mb-4">Courses & Specializations.</h2>
+                <p class="text-gray-500">Explore core degrees and popular specializations.</p>
+            </div>
+            <div class="grid md:grid-cols-3 lg:grid-cols-4 gap-6">
+                <button class="rounded-2xl p-6 bg-white border hover:shadow-md transition-all text-left" onclick="openDegreeInfo('mba')">
+                    <div class="w-12 h-12 rounded-lg bg-blue-50 flex items-center justify-center mb-4 text-blue-600">
+                        <i data-lucide="briefcase"></i>
+                    </div>
+                    <h3 class="text-lg font-semibold mb-1">MBA</h3>
+                    <p class="text-sm text-gray-500">Marketing, Finance, HR, Analytics</p>
+                </button>
+                <button class="rounded-2xl p-6 bg-white border hover:shadow-md transition-all text-left" onclick="openDegreeInfo('mca')">
+                    <div class="w-12 h-12 rounded-lg bg-purple-50 flex items-center justify-center mb-4 text-purple-600">
+                        <i data-lucide="code-2"></i>
+                    </div>
+                    <h3 class="text-lg font-semibold mb-1">MCA</h3>
+                    <p class="text-sm text-gray-500">AI, Cloud, Full-Stack</p>
+                </button>
+                <button class="rounded-2xl p-6 bg-white border hover:shadow-md transition-all text-left" onclick="openDegreeInfo('bba')">
+                    <div class="w-12 h-12 rounded-lg bg-green-50 flex items-center justify-center mb-4 text-green-600">
+                        <i data-lucide="trending-up"></i>
+                    </div>
+                    <h3 class="text-lg font-semibold mb-1">BBA</h3>
+                    <p class="text-sm text-gray-500">Digital Marketing, Finance</p>
+                </button>
+                <button class="rounded-2xl p-6 bg-white border hover:shadow-md transition-all text-left" onclick="openDegreeInfo('bca')">
+                    <div class="w-12 h-12 rounded-lg bg-orange-50 flex items-center justify-center mb-4 text-orange-600">
+                        <i data-lucide="cpu"></i>
+                    </div>
+                    <h3 class="text-lg font-semibold mb-1">BCA</h3>
+                    <p class="text-sm text-gray-500">Data Science, Cybersecurity</p>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <div id="degree-info-modal" class="fixed inset-0 z-[70] hidden opacity-0 pointer-events-none transition-all duration-300">
+        <div class="absolute inset-0 bg-black/40" onclick="closeDegreeInfo()"></div>
+        <div class="bg-white w-full max-w-md rounded-2xl shadow-2xl relative z-10 m-4 overflow-hidden border border-gray-100 mx-auto">
+            <div class="p-6 border-b border-gray-50 flex justify-between items-center">
+                <h3 class="font-serif text-xl font-medium" id="degree-info-title">Degree</h3>
+                <button onclick="closeDegreeInfo()" class="p-2 rounded-full hover:bg-gray-200 transition-colors">
+                    <i data-lucide="x" class="w-4 h-4 text-gray-500"></i>
+                </button>
+            </div>
+            <div class="p-6">
+                <div class="space-y-2" id="degree-info-list"></div>
+            </div>
+        </div>
+    </div>
+
+
+    <button onclick="toggleModal()" class="fixed top-1/2 right-0 -translate-y-1/2 z-40 px-4 py-3 rounded-l-xl shadow-lg bg-blue-600 text-white font-semibold hover:bg-blue-700">
+        Apply
+    </button>
+
+
+    <!-- Why Umbarka Section (moved right after hero) -->
+    <section class="py-24 bg-black text-white relative overflow-hidden" id="why-umbarka">
+        <div class="absolute top-0 right-0 w-96 h-96 bg-blue-900/30 rounded-full blur-3xl pointer-events-none"></div>
+        <div class="absolute bottom-0 left-0 w-96 h-96 bg-purple-900/30 rounded-full blur-3xl pointer-events-none"></div>
+        
+        <div class="max-w-7xl mx-auto px-6 relative z-10">
+            <div class="grid lg:grid-cols-2 gap-16 items-center">
+                <div class="reveal">
+                    <h2 class="text-5xl md:text-6xl font-bold mb-6 leading-tight">Why umbarka..?</h2>
+                    <p class="text-gray-400 text-lg mb-8 leading-relaxed">
+                        We are a team of educationists and career experts dedicated to making online education transparent and accessible. We don't just help you enroll; we help you build a career.
+                    </p>
+                    
+                    <div class="space-y-6">
+                        <div class="flex gap-4">
+                            <div class="w-12 h-12 rounded-xl bg-white/10 flex items-center justify-center shrink-0 border border-white/10">
+                                <i data-lucide="shield-check" class="w-6 h-6 text-blue-400"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-bold mb-2">100% Verified Partners</h3>
+                                <p class="text-gray-400 text-sm">We only partner with universities that have UGC-DEB entitlement and NAAC A+ accreditation.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex gap-4">
+                            <div class="w-12 h-12 rounded-xl bg-white/10 flex items-center justify-center shrink-0 border border-white/10">
+                                <i data-lucide="users" class="w-6 h-6 text-purple-400"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-bold mb-2">Unbiased Counseling</h3>
+                                <p class="text-gray-400 text-sm">Our counselors recommend courses based on your goals, not commissions.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex gap-4">
+                            <div class="w-12 h-12 rounded-xl bg-white/10 flex items-center justify-center shrink-0 border border-white/10">
+                                <i data-lucide="infinity" class="w-6 h-6 text-green-400"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-bold mb-2">Lifetime Support</h3>
+                                <p class="text-gray-400 text-sm">From application to alumni networking, we support you end-to-end.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="relative reveal delay-200">
+                    <div class="grid grid-cols-2 gap-4">
+                        <div class="space-y-4 translate-y-8">
+                            <div class="bg-white/5 p-6 rounded-2xl border border-white/10 backdrop-blur-sm">
+                                <h4 class="text-3xl font-bold text-white mb-1">50+</h4>
+                                <p class="text-xs text-gray-400 uppercase tracking-wider">University Partners</p>
+                            </div>
+                            <div class="bg-white/5 p-6 rounded-2xl border border-white/10 backdrop-blur-sm">
+                                <h4 class="text-3xl font-bold text-white mb-1">10k+</h4>
+                                <p class="text-xs text-gray-400 uppercase tracking-wider">Students Guided</p>
+                            </div>
+                        </div>
+                        <div class="space-y-4">
+                            <div class="bg-white/5 p-6 rounded-2xl border border-white/10 backdrop-blur-sm">
+                                <h4 class="text-3xl font-bold text-white mb-1">4.9/5</h4>
+                                <p class="text-xs text-gray-400 uppercase tracking-wider">Google Rating</p>
+                            </div>
+                            <div class="bg-blue-600 p-6 rounded-2xl border border-blue-500 shadow-xl shadow-blue-900/50 flex flex-col justify-between">
+                                <i data-lucide="thumbs-up" class="w-8 h-8 text-white mb-4"></i>
+                                <div>
+                                    <h4 class="font-bold text-white mb-1">Trusted</h4>
+                                    <p class="text-xs text-blue-200">By students across India</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
     <!-- University Logos Section -->
     <section class="py-10 border-y backdrop-blur-sm border-gray-100 bg-white/50" id="universities">
         <div class="max-w-7xl mx-auto px-6">
@@ -288,8 +482,8 @@ transform: translateY(0);
     <!-- College Detail Modal -->
     <div id="college-modal" class="fixed inset-0 z-[60] flex items-center justify-center hidden opacity-0 pointer-events-none transition-all duration-300">
         <div class="absolute inset-0 bg-black/50 backdrop-blur-sm" onclick="closeCollegeModal()"></div>
-        <div class="bg-white w-full max-w-2xl rounded-2xl shadow-2xl relative z-10 m-4 overflow-hidden transform scale-95 transition-transform duration-300 max-h-[90vh] overflow-y-auto" id="college-modal-content">
-            <div class="h-56 bg-white relative flex items-center justify-center overflow-hidden border-b border-gray-100 group">
+        <div class="bg-white w-full max-w-2xl rounded-2xl shadow-2xl relative z-10 m-4 overflow-hidden transform scale-95 transition-transform duration-300 h-[90vh] flex flex-col" id="college-modal-content">
+            <div class="relative flex items-center justify-center overflow-hidden border-b border-gray-100 group basis-1/2 min-h-[260px]">
                 <button onclick="closeCollegeModal()" class="absolute top-4 right-4 p-2 rounded-full bg-white/80 hover:bg-white transition-colors z-20 shadow-sm backdrop-blur-sm">
                     <i data-lucide="x" class="w-4 h-4 text-gray-900"></i>
                 </button>
@@ -305,8 +499,8 @@ transform: translateY(0);
                 <img id="modal-img" src="" class="w-full h-full object-cover">
             </div>
             
-            <div class="p-8">
-                <div class="flex justify-between items-start mb-6">
+            <div class="p-8 basis-1/2 overflow-y-auto">
+                <div class="flex justify-between items-start mb-4">
                     <div>
                         <h3 id="modal-title" class="text-3xl font-serif font-medium mb-2">College Name</h3>
                         <p class="text-gray-500 text-sm flex items-center gap-2">
@@ -314,10 +508,15 @@ transform: translateY(0);
                         </p>
                     </div>
                     <div class="text-right">
-                         <span class="inline-block px-3 py-1 rounded-full bg-green-100 text-green-700 text-xs font-bold mb-1">NAAC A+</span>
+                         <span class="inline-block px-3 py-1 rounded-full bg-green-100 text-green-700 text-xs font-bold mb-1" id="modal-accreditation">NAAC A+</span>
                          <p class="text-xs text-gray-500">Accredited</p>
                     </div>
                 </div>
+
+                <!-- About Section -->
+                <p id="modal-about" class="text-sm text-gray-600 mb-6 leading-relaxed border-b border-gray-100 pb-6">
+                    A premier institution known for its academic excellence and state-of-the-art infrastructure, providing world-class education to students globally.
+                </p>
 
                 <div class="grid grid-cols-2 gap-4 mb-8">
                     <div class="p-4 rounded-xl bg-gray-50 border border-gray-100">
@@ -348,16 +547,16 @@ transform: translateY(0);
                             <p class="font-medium text-gray-900" id="modal-fees">₹1.5L</p>
                          </div>
                          <div>
-                            <p class="text-gray-500 mb-1">Exam Mode</p>
-                            <p class="font-medium text-gray-900">100% Online (Proctored)</p>
+                            <p class="text-gray-500 mb-1">NIRF Rank</p>
+                            <p class="font-medium text-gray-900" id="modal-rank">Top 100</p>
+                         </div>
+                         <div>
+                            <p class="text-gray-500 mb-1">Established</p>
+                            <p class="font-medium text-gray-900" id="modal-established">2005</p>
                          </div>
                          <div>
                             <p class="text-gray-500 mb-1">Approvals</p>
-                            <p class="font-medium text-gray-900">UGC-DEB, AICTE</p>
-                         </div>
-                         <div>
-                            <p class="text-gray-500 mb-1">Eligibility</p>
-                            <p class="font-medium text-gray-900">10+2 / Graduation (50%)</p>
+                            <p class="font-medium text-gray-900" id="modal-approvals">UGC-DEB, AICTE</p>
                          </div>
                     </div>
                     
@@ -374,6 +573,8 @@ transform: translateY(0);
         </div>
     </div>
    
+    
+
     <!-- Courses Section -->
     <section class="py-24 bg-[#FDFCF8] relative" id="courses">
         <div class="max-w-7xl mx-auto px-6">
@@ -607,83 +808,7 @@ transform: translateY(0);
 
 
 
-    <!-- Why Umbarka Section -->
-    <section class="py-24 bg-black text-white relative overflow-hidden" id="why-umbarka">
-        <div class="absolute top-0 right-0 w-96 h-96 bg-blue-900/30 rounded-full blur-3xl pointer-events-none"></div>
-        <div class="absolute bottom-0 left-0 w-96 h-96 bg-purple-900/30 rounded-full blur-3xl pointer-events-none"></div>
-        
-        <div class="max-w-7xl mx-auto px-6 relative z-10">
-            <div class="grid lg:grid-cols-2 gap-16 items-center">
-                <div class="reveal">
-                    <span class="text-blue-400 font-bold tracking-wider text-xs uppercase mb-4 block">The Umbarka Difference</span>
-                    <h2 class="text-4xl md:text-5xl font-serif font-medium mb-6 leading-tight">More than just <br>admission consultants.</h2>
-                    <p class="text-gray-400 text-lg mb-8 leading-relaxed">
-                        We are a team of educationists and career experts dedicated to making online education transparent and accessible. We don't just help you enroll; we help you build a career.
-                    </p>
-                    
-                    <div class="space-y-6">
-                        <div class="flex gap-4">
-                            <div class="w-12 h-12 rounded-xl bg-white/10 flex items-center justify-center shrink-0 border border-white/10">
-                                <i data-lucide="shield-check" class="w-6 h-6 text-blue-400"></i>
-                            </div>
-                            <div>
-                                <h3 class="text-xl font-bold mb-2">100% Verified Partners</h3>
-                                <p class="text-gray-400 text-sm">We only partner with universities that have UGC-DEB entitlement and NAAC A+ accreditation.</p>
-                            </div>
-                        </div>
-                        
-                        <div class="flex gap-4">
-                            <div class="w-12 h-12 rounded-xl bg-white/10 flex items-center justify-center shrink-0 border border-white/10">
-                                <i data-lucide="users" class="w-6 h-6 text-purple-400"></i>
-                            </div>
-                            <div>
-                                <h3 class="text-xl font-bold mb-2">Unbiased Counseling</h3>
-                                <p class="text-gray-400 text-sm">Our counselors are trained to recommend courses based on YOUR career goals, not university commissions.</p>
-                            </div>
-                        </div>
-                        
-                        <div class="flex gap-4">
-                            <div class="w-12 h-12 rounded-xl bg-white/10 flex items-center justify-center shrink-0 border border-white/10">
-                                <i data-lucide="infinity" class="w-6 h-6 text-green-400"></i>
-                            </div>
-                            <div>
-                                <h3 class="text-xl font-bold mb-2">Lifetime Support</h3>
-                                <p class="text-gray-400 text-sm">From application to alumni networking, we support you throughout your educational journey.</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                
-                <div class="relative reveal delay-200">
-                    <div class="grid grid-cols-2 gap-4">
-                        <div class="space-y-4 translate-y-8">
-                            <div class="bg-white/5 p-6 rounded-2xl border border-white/10 backdrop-blur-sm">
-                                <h4 class="text-3xl font-bold text-white mb-1">50+</h4>
-                                <p class="text-xs text-gray-400 uppercase tracking-wider">University Partners</p>
-                            </div>
-                            <div class="bg-white/5 p-6 rounded-2xl border border-white/10 backdrop-blur-sm">
-                                <h4 class="text-3xl font-bold text-white mb-1">10k+</h4>
-                                <p class="text-xs text-gray-400 uppercase tracking-wider">Students Guided</p>
-                            </div>
-                        </div>
-                        <div class="space-y-4">
-                            <div class="bg-white/5 p-6 rounded-2xl border border-white/10 backdrop-blur-sm">
-                                <h4 class="text-3xl font-bold text-white mb-1">4.9/5</h4>
-                                <p class="text-xs text-gray-400 uppercase tracking-wider">Google Rating</p>
-                            </div>
-                            <div class="bg-blue-600 p-6 rounded-2xl border border-blue-500 shadow-xl shadow-blue-900/50 flex flex-col justify-between">
-                                <i data-lucide="thumbs-up" class="w-8 h-8 text-white mb-4"></i>
-                                <div>
-                                    <h4 class="font-bold text-white mb-1">Trusted</h4>
-                                    <p class="text-xs text-blue-200">By students across India</p>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
+    
 
     <!-- Testimonials -->
     <section class="py-24 bg-white" id="reviews">
@@ -957,6 +1082,34 @@ transform: translateY(0);
     </section>
 
     <!-- Footer -->
+    <section class="py-24 bg-white" id="team">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-serif font-medium mb-4">Our Founders & Team.</h2>
+                <p class="text-gray-500">Education-first leadership backed by a passionate counseling team.</p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="p-8 rounded-2xl border bg-[#FDFCF8] border-gray-100">
+                    <div class="w-16 h-16 rounded-2xl bg-black text-white flex items-center justify-center text-xl font-bold mb-4">AB</div>
+                    <h3 class="text-xl font-semibold">Abhishek</h3>
+                    <p class="text-sm text-gray-500">Founder & CEO</p>
+                    <p class="text-sm text-gray-600 mt-3">Ex-Admissions Head, 10+ years in EdTech, passionate about transparent online education.</p>
+                </div>
+                <div class="p-8 rounded-2xl border bg-[#FDFCF8] border-gray-100">
+                    <div class="w-16 h-16 rounded-2xl bg-black text-white flex items-center justify-center text-xl font-bold mb-4">MK</div>
+                    <h3 class="text-xl font-semibold">Manpreet Kaur</h3>
+                    <p class="text-sm text-gray-500">Co-founder & COO</p>
+                    <p class="text-sm text-gray-600 mt-3">Operations expert ensuring smooth admissions and student success workflows.</p>
+                </div>
+                <div class="p-8 rounded-2xl border bg-[#FDFCF8] border-gray-100">
+                    <div class="w-16 h-16 rounded-2xl bg-black text-white flex items-center justify-center text-xl font-bold mb-4">AD</div>
+                    <h3 class="text-xl font-semibold">Aveeram Dev</h3>
+                    <p class="text-sm text-gray-500">Head Counselor</p>
+                    <p class="text-sm text-gray-600 mt-3">Leads a team of counselors guiding students to the right degree paths.</p>
+                </div>
+            </div>
+        </div>
+    </section>
     <footer class="pt-20 pb-10 border-t bg-white border-gray-100">
         <div class="max-w-7xl mx-auto px-6">
             <div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-8 mb-16">
@@ -967,7 +1120,7 @@ transform: translateY(0);
                         </div>
                         <span class="font-semibold text-lg tracking-tight">Umbarka</span>
                     </div>
-                    <p class="text-sm text-gray-500 max-w-xs">Connecting ambitious students with India's best online universities. 100% Free Counseling.</p>
+                    
                 </div>
                 
                 <div class="flex gap-4">
@@ -1014,6 +1167,49 @@ transform: translateY(0);
         // Initialize Icons
         lucide.createIcons();
 
+        // Mobile Navigation Toggle
+        function toggleNav() {
+            const menu = document.getElementById('mobile-menu');
+            if (!menu) return;
+            if (menu.classList.contains('hidden')) {
+                menu.classList.remove('hidden');
+            } else {
+                menu.classList.add('hidden');
+            }
+        }
+
+        const degreeInfo = {
+            mba: ['Marketing Management', 'Finance', 'HR', 'Business Analytics', 'Operations'],
+            mca: ['AI & ML', 'Cloud Computing', 'Full-Stack Development', 'Cybersecurity'],
+            bba: ['Digital Marketing', 'Finance', 'Entrepreneurship', 'International Business'],
+            bca: ['Data Science', 'Cybersecurity', 'Cloud & DevOps', 'UI/UX']
+        };
+
+        function openDegreeInfo(key) {
+            const modal = document.getElementById('degree-info-modal');
+            const list = document.getElementById('degree-info-list');
+            const title = document.getElementById('degree-info-title');
+            title.innerText = key.toUpperCase();
+            list.innerHTML = '';
+            (degreeInfo[key] || []).forEach(item => {
+                const el = document.createElement('div');
+                el.className = 'p-3 rounded-lg border bg-gray-50 text-sm';
+                el.innerText = item;
+                list.appendChild(el);
+            });
+            modal.classList.remove('hidden');
+            void modal.offsetWidth;
+            modal.classList.remove('opacity-0', 'pointer-events-none');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeDegreeInfo() {
+            const modal = document.getElementById('degree-info-modal');
+            modal.classList.add('opacity-0', 'pointer-events-none');
+            document.body.style.overflow = 'auto';
+            setTimeout(() => modal.classList.add('hidden'), 300);
+        }
+
         // College Data
         const colleges = [
             {
@@ -1024,7 +1220,11 @@ transform: translateY(0);
                 location: 'Jalandhar, Punjab',
                 placement: '₹6-12 LPA',
                 emi: 'Starts ₹3,500',
-                accreditation: 'NAAC A++'
+                accreditation: 'NAAC A++',
+                about: 'LPU Online offers UGC-entitled degrees with a curriculum designed by industry experts. Known for its massive campus and diverse student community, it provides a flexible learning environment with live weekend classes.',
+                nirfRank: 'Ranked 38th (Univ)',
+                established: '2005',
+                approvals: 'UGC-DEB, AICTE'
             },
             {
                 name: 'Parul University',
@@ -1034,7 +1234,11 @@ transform: translateY(0);
                 location: 'Vadodara, Gujarat',
                 placement: '₹4-8 LPA',
                 emi: 'Starts ₹3,000',
-                accreditation: 'NAAC A++'
+                accreditation: 'NAAC A++',
+                about: 'Parul University is a leading private university in Gujarat, offering career-oriented online programs. It focuses on entrepreneurship and innovation, with a strong network of industrial partners for placements.',
+                nirfRank: 'Top 50 Innovation',
+                established: '2015',
+                approvals: 'UGC, AICTE'
             },
             {
                 name: 'Graphic Era University',
@@ -1044,7 +1248,11 @@ transform: translateY(0);
                 location: 'Dehradun, Uttarakhand',
                 placement: '₹5-9 LPA',
                 emi: 'Starts ₹4,000',
-                accreditation: 'NAAC A+'
+                accreditation: 'NAAC A+',
+                about: 'Located in the scenic foothills of Dehradun, Graphic Era offers high-quality online education with a focus on technical and management skills. It has a strong alumni network and excellent placement records.',
+                nirfRank: 'Ranked 55th (Univ)',
+                established: '1993',
+                approvals: 'UGC-DEB, AICTE, NAAC'
             },
             {
                 name: 'NMIMS Global',
@@ -1054,7 +1262,11 @@ transform: translateY(0);
                 location: 'Mumbai, Maharashtra',
                 placement: '₹8-18 LPA',
                 emi: 'Starts ₹5,500',
-                accreditation: 'NAAC A+'
+                accreditation: 'NAAC A+',
+                about: 'NMIMS Global Access is India’s premier distance learning institute. It offers widely recognized management programs with a curriculum that stays ahead of industry trends, perfect for working professionals.',
+                nirfRank: 'Ranked 21st (Mgmt)',
+                established: '1981',
+                approvals: 'UGC-DEB, AICTE'
             },
             {
                 name: 'Chitkara University',
@@ -1064,7 +1276,11 @@ transform: translateY(0);
                 location: 'Chandigarh, Punjab',
                 placement: '₹6-10 LPA',
                 emi: 'Starts ₹4,500',
-                accreditation: 'NAAC A+'
+                accreditation: 'NAAC A+',
+                about: 'Chitkara University is known for its strong academic pedagogy and industry-aligned courses. Its online programs are designed to provide practical knowledge and enhance employability skills.',
+                nirfRank: 'Top 100 (Univ)',
+                established: '2010',
+                approvals: 'UGC, AICTE'
             },
             {
                 name: 'Chandigarh University',
@@ -1074,7 +1290,11 @@ transform: translateY(0);
                 location: 'Mohali, Punjab',
                 placement: '₹5-12 LPA',
                 emi: 'Starts ₹3,000',
-                accreditation: 'NAAC A+'
+                accreditation: 'NAAC A+',
+                about: 'Chandigarh University is the youngest university to be ranked by NIRF. It offers affordable online degrees with a focus on holistic development and international exposure through global partnerships.',
+                nirfRank: 'Ranked 27th (Univ)',
+                established: '2012',
+                approvals: 'UGC-DEB, AICTE'
             }
         ];
 
@@ -1115,6 +1335,13 @@ transform: translateY(0);
             document.getElementById('modal-location').innerText = data.location;
             document.getElementById('modal-placement').innerText = data.placement;
             document.getElementById('modal-emi').innerText = data.emi;
+            document.getElementById('modal-accreditation').innerText = data.accreditation;
+            
+            // New Data Fields
+            document.getElementById('modal-about').innerText = data.about;
+            document.getElementById('modal-rank').innerText = data.nirfRank;
+            document.getElementById('modal-established').innerText = data.established;
+            document.getElementById('modal-approvals').innerText = data.approvals;
 
             // Process Courses into Tags
             const coursesContainer = document.getElementById('modal-courses-tags');
@@ -1214,6 +1441,17 @@ transform: translateY(0);
         // Simple Intersection Observer for scroll animations
         document.addEventListener('DOMContentLoaded', () => {
             startHeroSlider();
+            
+            // Auto open application form after 60s (one-time per visitor)
+            try {
+                const shown = localStorage.getItem('autoFormShown');
+                if (!shown) {
+                    setTimeout(() => {
+                        toggleModal();
+                        localStorage.setItem('autoFormShown', 'true');
+                    }, 60000);
+                }
+            } catch (e) {}
             
             const observerOptions = {
                 threshold: 0.1,
